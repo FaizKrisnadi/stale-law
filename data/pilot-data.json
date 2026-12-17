@@ -1,0 +1,575 @@
+{
+  "snapshotDate": "2026-11-09",
+  "pastDate": "2020-03-01",
+  "instruments": [
+    {
+      "id": "uu-25-2007",
+      "ref": "UU 25/2007",
+      "kind": "statute",
+      "subject": "Investment",
+      "title": "Investment law",
+      "titleId": "Undang-Undang Penanaman Modal",
+      "since": "2007-04-26",
+      "sinceLabel": "26 Apr 2007",
+      "summary": "The investment statute. Its amendments rewrote entry and licensing; the protection clauses were left alone.",
+      "events": [
+        {
+          "date": "26 Apr 2007",
+          "what": "Replaced the 1967 foreign investment law and the 1968 domestic investment law."
+        },
+        {
+          "date": "2 Nov 2020",
+          "label": "UU 11/2020",
+          "what": "Cipta Kerja rewrote the licensing architecture.",
+          "amend": true
+        },
+        {
+          "date": "2022",
+          "label": "Perppu 2/2022",
+          "what": "Replaced the Cipta Kerja text after the Constitutional Court ruling.",
+          "amend": true
+        },
+        {
+          "date": "31 Mar 2023",
+          "label": "UU 6/2023",
+          "what": "Lampiran, Pasal 77 amended Articles 2, 12, 13, 18 and 25. The cluster then closes and moves to banking.",
+          "amend": true,
+          "loc": "UU 6/2023, Lampiran, Pasal 77 angka 1–5"
+        }
+      ],
+      "units": [
+        {
+          "ref": "Pasal 7",
+          "short": "7",
+          "state": "survived",
+          "label": "Untouched since 2007",
+          "text": [
+            "(1) Pemerintah tidak akan melakukan tindakan nasionalisasi atau pengambilalihan hak kepemilikan penanam modal, kecuali dengan undang-undang.",
+            "(2) Dalam hal Pemerintah melakukan tindakan nasionalisasi atau pengambilalihan hak kepemilikan sebagaimana dimaksud pada ayat (1), Pemerintah akan memberikan kompensasi yang jumlahnya ditetapkan berdasarkan harga pasar.",
+            "(3) Jika diantara kedua belah pihak tidak tercapai kesepakatan tentang kompensasi atau ganti rugi sebagaimana dimaksud pada ayat (2), penyelesaiannya dilakukan melalui arbitrase."
+          ],
+          "gloss": "Nationalisation only by statute, compensation at market price, and arbitration if the parties cannot agree on the amount.",
+          "note": "UU 6/2023 did not name this article, so the 2007 text is still the live text."
+        },
+        {
+          "ref": "Pasal 32",
+          "short": "32",
+          "state": "survived",
+          "label": "Untouched since 2007",
+          "text": [
+            "(1) Dalam hal terjadi sengketa di bidang penanaman modal antara Pemerintah dengan penanam modal, para pihak terlebih dahulu menyelesaikan sengketa tersebut melalui musyawarah dan mufakat.",
+            "(2) Dalam hal penyelesaian sengketa sebagaimana dimaksud pada ayat (1) tidak tercapai, penyelesaian sengketa tersebut dapat dilakukan melalui arbitrase atau alternatif penyelesaian sengketa atau pengadilan sesuai dengan ketentuan peraturan perundang-undangan.",
+            "(3) Dalam hal terjadi sengketa di bidang penanaman modal antara Pemerintah dengan penanam modal dalam negeri, para pihak dapat menyelesaikan sengketa tersebut melalui arbitrase berdasarkan kesepakatan para pihak, dan jika penyelesaian sengketa melalui arbitrase tidak disepakati, penyelesaian sengketa tersebut akan dilakukan di pengadilan.",
+            "(4) Dalam hal terjadi sengketa di bidang penanaman modal antara Pemerintah dengan penanam modal asing, para pihak akan menyelesaikan sengketa tersebut melalui arbitrase internasional yang harus disepakati oleh para pihak."
+          ],
+          "gloss": "Deliberate first. Failing that, arbitration, ADR or a court. For a foreign investor: international arbitration which the parties must agree to.",
+          "note": "The last four words of ayat (4) are the point. The statute supplies a forum, not consent."
+        },
+        {
+          "ref": "Pasal 2",
+          "short": "2",
+          "state": "rewritten",
+          "label": "Rewritten 2023",
+          "text": [
+            "Ketentuan dalam Undang-Undang ini berlaku dan menjadi acuan utama bagi Penanaman Modal di semua sektor di wilayah Negara Kesatuan Republik Indonesia."
+          ],
+          "gloss": "Scope: the law applies to all sectors and is the primary reference.",
+          "note": "UU 6/2023, Pasal 77 angka 1."
+        },
+        {
+          "ref": "Pasal 12",
+          "short": "12",
+          "state": "rewritten",
+          "label": "Rewritten 2023",
+          "text": [
+            "(1) Semua bidang usaha terbuka bagi kegiatan Penanaman Modal, kecuali bidang usaha yang dinyatakan tertutup untuk Penanaman Modal atau kegiatan yang hanya dapat dilakukan oleh Pemerintah Pusat."
+          ],
+          "gloss": "The closed list is restated, and the President sets it by regulation.",
+          "note": "UU 6/2023, Pasal 77 angka 2. The article also lists six closed fields; only the first paragraph is pinned here."
+        },
+        {
+          "ref": "Pasal 13",
+          "short": "13",
+          "state": "rewritten",
+          "label": "Rewritten 2023",
+          "gloss": "Partnership and empowerment duties toward cooperatives and small business.",
+          "note": "UU 6/2023, Pasal 77 angka 3. Not pinned."
+        },
+        {
+          "ref": "Pasal 18",
+          "short": "18",
+          "state": "rewritten",
+          "label": "Rewritten 2023",
+          "gloss": "Investment facilities and the criteria for granting them.",
+          "note": "UU 6/2023, Pasal 77 angka 4. Not pinned."
+        },
+        {
+          "ref": "Pasal 25",
+          "short": "25",
+          "state": "rewritten",
+          "label": "Rewritten 2023",
+          "gloss": "Company establishment and business licensing.",
+          "note": "UU 6/2023, Pasal 77 angka 5. Not pinned."
+        }
+      ],
+      "source": {
+        "label": "JDIH Kementerian Keuangan, full text of UU 25/2007",
+        "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2007/25TAHUN2007UU.htm",
+        "notes": "BPK records the instrument as in force, amended by UU 11/2020, Perppu 2/2022 and UU 6/2023. The amending cluster was read in UU 6/2023's lampiran, not in a consolidation. The 26 April 2007 date is from the statute text (LN 2007 No. 67); BPK's metadata field shows 26 April 2008. UU 11/2020's date of 2 November 2020 is from its BPK record."
+      }
+    },
+    {
+      "id": "uu-6-2023",
+      "ref": "UU 6/2023",
+      "kind": "statute",
+      "subject": "Omnibus",
+      "title": "Cipta Kerja",
+      "titleId": "Undang-Undang Cipta Kerja",
+      "since": "2023-03-31",
+      "sinceLabel": "31 Mar 2023",
+      "summary": "The omnibus that replaced the 2020 job-creation law after the Constitutional Court ruling.",
+      "events": [
+        {
+          "date": "31 Mar 2023",
+          "what": "Ratified Perppu 2/2022, which had replaced UU 11/2020."
+        }
+      ],
+      "units": [
+        {
+          "ref": "Pasal 77",
+          "short": "77",
+          "state": "survived",
+          "label": "The investment cluster",
+          "gloss": "Amends the investment law in five numbered items: Articles 2, 12, 13, 18 and 25. Item five ends and the text moves to banking.",
+          "note": "This amendment cluster does not amend Articles 7 or 32; check the complete legislative history separately."
+        }
+      ],
+      "source": {
+        "label": "BPK, UU 6/2023 with lampiran (1,126 pages)",
+        "url": "https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023",
+        "notes": "The lampiran has a text layer; Pasal 77 was read directly. Its digits render with letter O substitutions in places, a quirk of the file."
+      }
+    },
+    {
+      "id": "uu-5-1986",
+      "ref": "UU 5/1986",
+      "kind": "statute",
+      "subject": "Administrative courts",
+      "title": "Administrative court procedure",
+      "titleId": "Peradilan Tata Usaha Negara",
+      "since": "1986-12-29",
+      "sinceLabel": "1986",
+      "summary": "Article 55 states a 90-day period; procedural rules may affect the applicable trigger.",
+      "events": [
+        {
+          "date": "1986",
+          "what": "Created the state administrative court and its filing rules."
+        },
+        {
+          "date": "2004",
+          "label": "UU 9/2004",
+          "what": "Rewrote 33 articles of this statute.",
+          "amend": true,
+          "loc": "2, 4, 6, 7, 12–22, 26, 28–38, 42, 44–46, 53, 116"
+        },
+        {
+          "date": "2009",
+          "label": "UU 51/2009",
+          "what": "Rewrote 18 articles of this statute.",
+          "amend": true,
+          "loc": "1, 9A, 14, 20, 21, 25, 28, 30, 32–36, 39B, 42, 43, 116, 135"
+        }
+      ],
+      "units": [
+        {
+          "ref": "Pasal 55",
+          "short": "55",
+          "state": "survived",
+          "label": "Never amended",
+          "text": [
+            "Gugatan dapat diajukan hanya dalam tenggang waktu sembilan puluh hari terhitung sejak saat diterimanya atau diumumkannya Keputusan Badan atau Pejabat Tata Usaha Negara."
+          ],
+          "gloss": "Article 55 states a 90-day period from receipt or announcement of the decision. PERMA 6/2018 Article 5 addresses timing after administrative remedies and for certain third parties; determine the trigger from the facts.",
+          "note": "Neither amending statute lists Article 55. This is not a complete deadline calculator; check PERMA 6/2018 and the procedural facts."
+        }
+      ],
+      "source": {
+        "label": "BPK, UU 5/1986 and both amending statutes",
+        "url": "https://peraturan.bpk.go.id/Details/46914/uu-no-5-tahun-1986",
+        "notes": "Article 55 was read in the 1986 text; both amending instruments were checked article by article."
+      }
+    },
+    {
+      "id": "uu-9-2004",
+      "ref": "UU 9/2004",
+      "kind": "statute",
+      "subject": "Administrative courts",
+      "title": "First amendment to the court law",
+      "titleId": "Perubahan atas UU 5/1986",
+      "since": "2004-01-01",
+      "sinceLabel": "2004",
+      "summary": "Amends 33 articles of the 1986 court law and leaves Article 55 alone.",
+      "events": [
+        {
+          "date": "2004",
+          "what": "Rewrote 33 articles of UU 5/1986.",
+          "loc": "2, 4, 6, 7, 12–22, 26, 28–38, 42, 44–46, 53, 116"
+        }
+      ],
+      "units": [],
+      "source": {
+        "label": "JDIH Kementerian Keuangan, full text",
+        "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2004/9TAHUN2004UU.htm",
+        "notes": "The amending list was read from the statute itself."
+      }
+    },
+    {
+      "id": "uu-51-2009",
+      "ref": "UU 51/2009",
+      "kind": "statute",
+      "subject": "Administrative courts",
+      "title": "Second amendment to the court law",
+      "titleId": "Perubahan kedua atas UU 5/1986",
+      "since": "2009-10-29",
+      "sinceLabel": "2009",
+      "summary": "Amends 18 articles of the 1986 court law and leaves Article 55 alone.",
+      "events": [
+        {
+          "date": "2009",
+          "what": "Rewrote 18 articles of UU 5/1986.",
+          "loc": "1, 9A, 14, 20, 21, 25, 28, 30, 32–36, 39B, 42, 43, 116, 135"
+        }
+      ],
+      "units": [],
+      "source": {
+        "label": "BPK, UU 51/2009",
+        "url": "https://peraturan.bpk.go.id/Details/38851/uu-no-51-tahun-2009",
+        "notes": "The amending list was read from the statute itself."
+      }
+    },
+    {
+      "id": "perpres-10-2021",
+      "ref": "Perpres 10/2021",
+      "kind": "perpres",
+      "subject": "Investment list",
+      "title": "The positive investment list",
+      "titleId": "Bidang Usaha Penanaman Modal",
+      "since": "2021-03-04",
+      "sinceLabel": "4 Mar 2021",
+      "summary": "The positive list: priority sectors, small-business sectors, and sectors with conditions.",
+      "events": [
+        {
+          "date": "4 Mar 2021",
+          "what": "Replaced the negative list with a positive list."
+        },
+        {
+          "date": "25 May 2021",
+          "label": "Perpres 49/2021",
+          "what": "Amended Pasal 2, Pasal 6 and the alcohol rows. It does not mention the nickel codes.",
+          "amend": true,
+          "loc": "Perpres 49/2021, Pasal I angka 1–2"
+        }
+      ],
+      "units": [
+        {
+          "ref": "Lampiran I No. 107 · KBLI 24202",
+          "short": "24202",
+          "state": "survived",
+          "label": "Condition: technology transfer",
+          "text": [
+            "Melakukan alih teknologi"
+          ],
+          "gloss": "Row 107, non-ferrous metal basic industry. The only condition in the column is technology transfer. No equity cap appears.",
+          "note": "Lampiran I page 17. The same code is absent from Lampiran II and Lampiran III."
+        },
+        {
+          "ref": "KBLI 24202B1 · nickel matte",
+          "short": "24202B1",
+          "state": "survived",
+          "label": "Row 107 condition applies",
+          "gloss": "Nickel metal from ore by pyrometallurgy, with the product scope spelled out.",
+          "note": "Lampiran I page 34. Its own requirement cell is empty; the technology-transfer condition sits on row 107, which covers this sub-code."
+        },
+        {
+          "ref": "KBLI 24202B2 · MHP",
+          "short": "24202B2",
+          "state": "survived",
+          "label": "Row 107 condition applies",
+          "gloss": "Nickel metal from ore by hydrometallurgy, the mixed hydroxide precipitate route.",
+          "note": "Lampiran I page 35. Its own requirement cell is empty; the row 107 condition covers it."
+        }
+      ],
+      "source": {
+        "label": "BPK, Perpres 10/2021 and the lampiran archive",
+        "url": "https://peraturan.bpk.go.id/Details/161806/perpres-no-10-tahun-2021",
+        "notes": "The lampiran ships as a four-file archive; the three lampiran are rotated scans with no text layer, so the rows were read by OCR of rendered pages and checked against column positions."
+      }
+    },
+    {
+      "id": "perpres-49-2021",
+      "ref": "Perpres 49/2021",
+      "kind": "perpres",
+      "subject": "Investment list",
+      "title": "Amendment to the positive list",
+      "titleId": "Perubahan atas Perpres 10/2021",
+      "since": "2021-05-25",
+      "sinceLabel": "25 May 2021",
+      "summary": "A narrow amendment about alcohol, plus a restatement of the open-list rule.",
+      "events": [
+        {
+          "date": "25 May 2021",
+          "what": "Amended Pasal 2, Pasal 6 and the alcohol rows of Perpres 10/2021.",
+          "loc": "Pasal I angka 1–2"
+        }
+      ],
+      "units": [],
+      "source": {
+        "label": "BPK, Perpres 49/2021",
+        "url": "https://peraturan.bpk.go.id/Details/168534/perpres-no-49-tahun-2021",
+        "notes": "Checked for any mention of 24202 or nickel: none."
+      }
+    },
+    {
+      "id": "bit-1994",
+      "ref": "China–Indonesia BIT 1994",
+      "kind": "treaty",
+      "subject": "Treaty",
+      "title": "China–Indonesia bilateral investment treaty",
+      "titleId": "Bilateral investment treaty",
+      "sinceWord": "Signed",
+      "since": "1994-01-01",
+      "sinceLabel": "1994",
+      "summary": "Terminated in 2015, with a ten-year survival clause that expired in March 2025.",
+      "events": [
+        {
+          "date": "1994",
+          "what": "Bilateral investment treaty between Indonesia and China."
+        },
+        {
+          "date": "31 Mar 2015",
+          "what": "Termination took effect.",
+          "amend": false,
+          "mark": "terminated"
+        },
+        {
+          "date": "31 Mar 2025",
+          "what": "The survival window for pre-termination investments closed.",
+          "mark": "expired"
+        }
+      ],
+      "units": [
+        {
+          "ref": "Survival clause",
+          "short": "survival",
+          "state": "gone",
+          "label": "Expired 31 March 2025",
+          "gloss": "A measure taken in 2026 cannot, as a general matter, be brought under this treaty.",
+          "note": "Two concordant sources. The termination instrument was not retrieved for this pilot."
+        }
+      ],
+      "source": {
+        "label": "UNCTAD treaty record (termination date); King & Wood Mallesons, 2 Sep 2026 (survival expiry)",
+        "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaties/bit/913/china---indonesia-bit-1994-",
+        "notes": "Secondary sources, not the instrument. Retrieve the termination notification before citing the date in a filing."
+      }
+    },
+    {
+      "id": "acfta-iia",
+      "ref": "ACFTA Investment Agreement",
+      "kind": "treaty",
+      "subject": "Treaty",
+      "title": "ASEAN–China investment agreement",
+      "titleId": "ASEAN–China Investment Agreement",
+      "since": "2010-01-01",
+      "sinceLabel": "By 2020 · exact date unresolved",
+      "sinceWord": "Status",
+      "summary": "A potential investor-state route, subject to treaty conditions and jurisdiction.",
+      "events": [
+        {
+          "date": "15 Aug 2009",
+          "what": "Signed. Article 27 provides for entry into force six months later."
+        },
+        {
+          "date": "2010",
+          "what": "Records disagree on the precise entry-into-force date for Indonesia. The agreement was in force by 2020."
+        }
+      ],
+      "units": [
+        {
+          "ref": "Art. 7(2)(a)",
+          "short": "7",
+          "state": "survived",
+          "label": "FET means one thing",
+          "text": [
+            "fair and equitable treatment refers to the obligation of each Party not to deny justice in any legal or administrative proceedings."
+          ],
+          "gloss": "The quoted clause describes fair and equitable treatment in terms of denial of justice in legal or administrative proceedings. Its application to a particular measure requires further legal analysis.",
+          "note": "Quoted from the treaty text."
+        },
+        {
+          "ref": "Art. 8",
+          "short": "8",
+          "state": "survived",
+          "label": "Expropriation and compensation",
+          "text": [
+            "the fair market value of the expropriated investment at the time when expropriation was publicly announced or when expropriation occurred, whichever is earlier"
+          ],
+          "gloss": "Lawful only for a public purpose, in accordance with domestic law, without discrimination, and with compensation at fair market value.",
+          "note": "The word “indirect” does not appear in Article 8 as retrieved. Treat protection against indirect expropriation as an argument to build, not a text to quote."
+        },
+        {
+          "ref": "Art. 4",
+          "short": "4",
+          "state": "survived",
+          "label": "Admission is outside it",
+          "text": [
+            "management, conduct, operation, maintenance, use, sale, liquidation, or other forms of disposal"
+          ],
+          "gloss": "National treatment covers running an investment, not being let into a sector.",
+          "note": "This is the clause's scope list, quoted in part. The full sentence adds the standard of treatment that applies inside it."
+        },
+        {
+          "ref": "Art. 14",
+          "short": "14",
+          "state": "survived",
+          "label": "ISDS exists, within limits",
+          "gloss": "Article 14(1) addresses qualifying claims alleging a breach of Articles 4, 5 or 7–10 causing loss or damage in relation to management, conduct, operation, sale or disposition. Other conditions apply.",
+          "note": "Article 14 was checked in ASEAN’s treaty text. Jurisdiction depends on the facts and the complete provision."
+        }
+      ],
+      "source": {
+        "label": "ASEAN treaty text",
+        "url": "https://asean.org/wp-content/uploads/2021/08/Asean-Document-Series-ADS2009.pdf",
+        "notes": "Articles 3 to 8 and Article 14 are recorded from treaty text. The exact date of entry into force for Indonesia remains unresolved."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "D1",
+      "proposition": "Nationalisation only by statute; compensation at market price; arbitration if the amount is disputed",
+      "instrument": "UU 25/2007 Art. 7(1)–(3)",
+      "locator": "JDIH Kemenkeu, corroborated PPID Unud",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "D2",
+      "proposition": "Equal treatment for investors of any country, except treaty privileges",
+      "instrument": "UU 25/2007 Art. 6(1)–(2)",
+      "locator": "JDIH Kemenkeu",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "D3",
+      "proposition": "Deliberation first; failing that, arbitration, ADR or a court; a foreign-investor dispute goes to international arbitration which the parties must agree to",
+      "instrument": "UU 25/2007 Art. 32(1)–(4)",
+      "locator": "JDIH Kemenkeu, full text of all four paragraphs",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "D4",
+      "proposition": "As enacted in 2007: all sectors open except those closed or conditional, set by Perpres. Art. 12 was rewritten by UU 6/2023 (D5); the current closed list was not quoted in this pilot",
+      "instrument": "UU 25/2007 Art. 12 (2007 text)",
+      "locator": "PPID Unud",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "D5",
+      "proposition": "UU 6/2023 amended only Arts. 2, 12, 13, 18 and 25 of UU 25/2007 — Arts. 7 and 32 untouched",
+      "instrument": "UU 6/2023, Lampiran, Pasal 77 angka 1–5",
+      "locator": "BPK, 1126-pp lampiran retrieved; the cluster amending UU 25/2007 lists five articles and then closes",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "D6",
+      "proposition": "Current positive list is Perpres 10/2021 as amended by Perpres 49/2021",
+      "instrument": "Perpres 10/2021; Perpres 49/2021",
+      "locator": "BPK 10/2021 (Berlaku, diubah dengan 49/2021) · BPK 49/2021 · all four lampiran files retrieved",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "D7",
+      "proposition": "Nickel matte and MHP carry no foreign-ownership ceiling in the positive list; the stated condition is technology transfer",
+      "instrument": "Perpres 10/2021 Lampiran I, No. 107 (KBLI 24202) and sub-codes 24202B1–B2",
+      "locator": "BPK — Lampiran I hlm. 17 and 34–35, OCR of the scanned lampiran. Persyaratan column: \"Melakukan alih teknologi\". No percentage appears in Lampiran I, II or III for these codes.",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "D8",
+      "proposition": "Article 55 states a 90-day period; procedural rules affect the applicable trigger",
+      "instrument": "UU 5/1986 Art. 55; UU 9/2004; UU 51/2009",
+      "locator": "BPK 5/1986 Art. 55 verbatim · UU 9/2004 amends Arts. 2,4,6,7,12–22,26,28–38,42,44–46,53,116 · UU 51/2009 amends Arts. 1,9A,14,20,21,25,28,30,32–36,39B,42,43,116,135. Art. 55 is in neither list. PERMA 6/2018 Art. 5 addresses administrative remedies and certain third parties; the deadline is case-specific.",
+      "status": "VERIFIED (text; application depends on facts)"
+    },
+    {
+      "id": "T1",
+      "proposition": "1994 China–Indonesia BIT terminated effective 31 Mar 2015; survival expired 31 Mar 2025",
+      "instrument": "Treaty status",
+      "locator": "KWM, 2 Sep 2026 · UNCTAD treaty record and OECD report termination. Termination notice not retrieved. Survival clause: Art. XIII(2) of the signed text continues Articles I–XII (so do Jus Mundi and the MOFCOM Chinese text; the MOFCOM English transcription reads \"I to VI\"). Art. IX is therefore inside the range; its arbitration limb, Art. IX(3), covers only the amount of compensation for expropriation. Corrected 13 Nov 2026.",
+      "status": "EXTERNAL (2 sources)"
+    },
+    {
+      "id": "T2",
+      "proposition": "ACFTA Investment Agreement in force by 2020; ISDS included; exact date unresolved",
+      "instrument": "Treaty record",
+      "locator": "Jus Mundi. ASEAN’s official register gives 15 Jan 2010 and Indonesia notification 27 Sep 2010; Article 27 of the signed text and another record give conflicting dates. Precise entry into force for Indonesia unresolved.",
+      "status": "EXTERNAL"
+    },
+    {
+      "id": "T3",
+      "proposition": "Art. 7(2)(a): FET means not denying justice in legal or administrative proceedings",
+      "instrument": "ACFTA IIA Art. 7",
+      "locator": "Quoted verbatim in memo §5.2",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "T4",
+      "proposition": "Art. 8: expropriation lawful only for public purpose, lawfully, non-discriminatorily, with fair market value",
+      "instrument": "ACFTA IIA Art. 8",
+      "locator": "Quoted verbatim. \"Indirect\" does not appear in the text retrieved.",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "T5",
+      "proposition": "Art. 4: national treatment excludes admission and establishment",
+      "instrument": "ACFTA IIA Art. 4",
+      "locator": "Quoted verbatim",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "T6",
+      "proposition": "Art. 3(2): covers investments before or after entry into force; not earlier acts",
+      "instrument": "ACFTA IIA Art. 3",
+      "locator": "Quoted verbatim",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "T7",
+      "proposition": "Art. 14 ISDS scope limited to management, conduct, operation, sale or disposition",
+      "instrument": "ACFTA IIA Art. 14",
+      "locator": "ASEAN treaty text, Article 14(1), treaty pp. 19–24. Qualifying claims must allege breaches of Articles 4, 5 or 7–10 causing loss or damage; other conditions apply.",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "T8",
+      "proposition": "RCEP investment chapter contains no investor–state arbitration article; Art. 10.18 commits the Parties only to discuss one",
+      "instrument": "RCEP Ch. 10, Arts. 10.1–10.18",
+      "locator": "RCEP Chapter 10, DFAT copy of the signed text: eighteen articles, none on investor–state arbitration; Art. 10.18 (Work Programme) read in full. RCEP entered into force for Indonesia on 2 Jan 2023 (ASEAN Secretariat). Whether and when the Art. 10.18 discussions produce a mechanism was not checked; Kluwer, 2020 is commentary on that point.",
+      "status": "VERIFIED (text)"
+    },
+    {
+      "id": "T9",
+      "proposition": "Indonesia remains an ICSID Contracting State in 2026",
+      "instrument": "ICSID/8, July 2026",
+      "locator": "ICSID database. No denunciation found.",
+      "status": "EXTERNAL"
+    },
+    {
+      "id": "F1",
+      "proposition": "The 2025–2026 measures a claim would attach to",
+      "instrument": "PP 8/2025; PP 21/2026; PP 25/2024; PP 24/2026",
+      "locator": "KWM, 2 Sep 2026. Each needs checking against peraturan.go.id.",
+      "status": "EXTERNAL"
+    }
+  ]
+}
