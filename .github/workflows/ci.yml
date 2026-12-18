@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JS syntax
+        run: |
+          node --check in-force/lib.js
+          node --check in-force/app.js
+          node --check tests/in-force.test.js
+          node --check tests/in-force-ui.test.js
+          node --check tests/site-consistency.test.js
+      - name: Run unit and consistency tests
+        run: npm test
